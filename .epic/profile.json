@@ -1,0 +1,8 @@
+{
+  "architecture": "epic",
+  "profile": "terminal",
+  "base": {
+    "name": "epic-terminal",
+    "version": "1.0.0"
+  }
+}
